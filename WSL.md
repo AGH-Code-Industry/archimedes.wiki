@@ -34,7 +34,8 @@ Just type
 wsl
 ```
 #### Windows Terminal
-With Windows Terminal you will have your Ubuntu added as profile automatically
+With Windows Terminal you will have your Ubuntu added as profile automatically. 
+You can start Ubuntu by clicking Ubuntu profile tab
 ![obraz](https://github.com/AGH-Code-Industry/archimedes/assets/56131227/048964c0-c62c-46bf-bdfc-886e37f80293)
 
 #### Windows search bar
