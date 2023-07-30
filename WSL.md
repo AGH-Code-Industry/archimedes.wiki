@@ -3,7 +3,6 @@
 - Internet connection
 - Windows 10 or 11
 - Your processor must support virtualization
-- Windows Core Izolation must be turned on
 ## Enabling wsl feature
 ```powershell
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
@@ -13,7 +12,7 @@ or you can simply run the following command in powershell that will do the same 
 ```powershell
 wsl --install
 ```
-Unfortunately, this will install Ubuntu 20.04 if you want to install Ubuntu 22.04 you will have to do it manually by following the steps below
+Unfortunately, this will install Ubuntu 20.04, if you want to install Ubuntu 22.04 you will have to do it manually by following the steps below
 
 ## Installing Ubuntu
 ### Checking if Ubuntu-22.04 is available
@@ -21,7 +20,7 @@ Unfortunately, this will install Ubuntu 20.04 if you want to install Ubuntu 22.0
 wsl -l -o
 ```
 If you don't see [Ubuntu 22.04](https://www.microsoft.com/store/productId/9PN20MSR04DW) in the list, you will have install to it from the Microsoft Store
-![Ubuntu img](Ub22.png) 
+![Ubuntu img](https://github.com/AGH-Code-Industry/archimedes/assets/56131227/88bc433e-9f86-4f20-904e-eb0996ec5c52)
 
 ### Installing Ubuntu-22.04
 ```powershell
