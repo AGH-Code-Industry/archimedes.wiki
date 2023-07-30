@@ -26,6 +26,20 @@ If you don't see [Ubuntu 22.04](https://www.microsoft.com/store/productId/9PN20M
 ```powershell
 wsl --install -d Ubuntu-22.04
 ```
+### Starting Ubuntu
+
+#### CMD / Powershell
+Just type
+```powershell
+wsl
+```
+#### Windows Terminal
+With Windows Terminal you will have your Ubuntu added as profile automatically
+![obraz](https://github.com/AGH-Code-Industry/archimedes/assets/56131227/048964c0-c62c-46bf-bdfc-886e37f80293)
+
+#### Windows search bar
+Just search Ubuntu in your search bar it should show up.
+
 ### Updating \& Upgrading Ubuntu
 ```bash
 sudo apt update && sudo apt upgrade
