@@ -1,5 +1,5 @@
 # Installation
-This guide was created based on Windows 11 with Visual Studio 17.6.5.
+This guide was created based on `Windows 11` with `Visual Studio 17.6.5` and `PowerShell`.
 
 ## Build tools
 
@@ -10,13 +10,13 @@ First, install latest versions of (check '**add to PATH**' options):
 
 ## Visual Studio settings
 
-Second, install `C++ CMake tools for Windows` in Visual Studio Installer.
+Second, install `C++ CMake tools for Windows` in Visual Studio Installer:
 
-`IMAGE HERE`
+![cmake4windows](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/4f3c6dd7-778f-4b64-ae1a-d8bec31617ec)
 
-Thrid, in Visual Studio `Tools -> Options -> CMake -> General` set `CMake configuration file` to `Never use CMake Presets`
+Thrid, in Visual Studio `Tools -> Options -> CMake -> General` set `CMake configuration file` to `Never use CMake Presets`:
 
-`IMAGE HERE`
+![cmake_presets](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/ea0d5def-d0df-4faa-950e-8d690d9436a0)
 
 ## Setting Archimedes
 ### Cloning Archimedes
@@ -47,17 +47,17 @@ Open profiles directory in Explorer:
 explorer "$env:UserProfile\.conan2\profiles"
 ```
 
-Copy and paste 2 copies of default profile and change their names to `archimedes` and `archimedes_debug`:
+Copy and paste 2 copies of `default` profile and change their names to `archimedes` and `archimedes_debug`:
 
-`IMAGES HERE`
+![conan_profiles](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/7b88847e-ca54-4cca-9f94-3bae6a59a712)
 
-Edit `archimedes` by changing option `compiler.cppstd` to `20`.
+Edit `archimedes` by changing option `compiler.cppstd` to `20`:
 
-`IMAGE HERE`
+![profile_normal](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/2666b98e-d607-46a2-a689-ad4b291e29e2)
 
-Edit `archimedes_debug` likewise and change option `build_type` to `Debug` and add option `compiler.runtime_type=Debug`
+Edit `archimedes_debug` likewise and change option `build_type` to `Debug` and add option `compiler.runtime_type=Debug`:
 
-`IMAGE HERE`
+![profile_debug](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/bc440dab-ffec-45bc-ae00-3de6c12e2230)
 
 #### Installing packages
 
@@ -67,17 +67,19 @@ conan install . --output-folder=conan_files --build=missing --profile=archimedes
 conan install . --output-folder=conan_files --build=missing --profile=archimedes_debug
 ```
 
-Next, open your repo folder in Visual Studio.
+Next, open your repo folder in Visual Studio:
 
-`IMAGE HERE`
+![open_repo](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/fef43e18-ac30-42fa-9b8a-9a10776d8aaa)
 
-Create configurations `x64-Debug` and `x64-Release`.
+Create configurations `x64-Debug` and `x64-Release`:
 
-`IMAGE HERE`
+![create_conf1](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/3c7b58ab-2ebf-4be5-95d8-671cc63fbf53)
+![create_conf2](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/8576904f-4619-4e4c-939c-80515b8efbfa)
 
-For both configurations set setting `CMake generator` to `Visual Studio 17 2022 Win64`
+For both configurations set setting `CMake generator` to `Visual Studio 17 2022 Win64`:
 
-`IMAGE HERE`
+![create_conf3](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/bd5ad8d8-a8f6-4b93-9e4f-7309abcc7184)
+![create_conf4](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/b39b91ae-29d5-41c2-abe8-f73c83ea35f2)
 
 Now include it in your CMake file:
 
@@ -89,5 +91,6 @@ target_link_libraries(${PROJECT_NAME} archimedes)
 
 ...
 ```
+Save(`CTRL-S`) CMake file to reload it in Visual Studio.
 
 You can now select configuration and build/debug your project.
