@@ -57,7 +57,7 @@ Edit `archimedes` by changing option `compiler.cppstd` to `20`:
 
 Edit `archimedes_debug` likewise and change option `build_type` to `Debug` and add option `compiler.runtime_type=Debug`:
 
-![profile_debug](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/bc440dab-ffec-45bc-ae00-3de6c12e2230)
+![profile_debug](https://github.com/AGH-Code-Industry/archimedes/assets/72704303/f76ca1ac-f71f-4b63-949a-b10e368f2b0c)
 
 #### Installing packages
 
