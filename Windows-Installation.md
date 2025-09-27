@@ -8,7 +8,7 @@
 2. Extract the **pkg-config** into the directory of your choosing (ex. `C:/pkg-config`)
 3. Add directory with **pkg-config** to **PATH**:
 	1. Open the `Edit the system environment variables` window. <br>
-	<img src="images/path/0.png">
+	<img src="./images/path/0.png">
 	2. Open the `Environment Variables` subwindow. <br>
 	<img src="images/path/1.png">
 	3. Add directory with the executable. <br>
