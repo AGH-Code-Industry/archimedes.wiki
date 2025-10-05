@@ -2,4 +2,4 @@
 
 ## Windows
 
-Installation guide at [this link](/installation/windows/README.md).
+Installation guide at [this link](https://github.com/AGH-Code-Industry/archimedes/wiki/Windows-Installation).
