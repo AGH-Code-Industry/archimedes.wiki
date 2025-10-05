@@ -1,63 +1,25 @@
 # Archimedes
-Archimedes - Game Engine
 
-# Installation
-Archimedes is actually a C++ library. A tested way to link it into your game
-is using `git submodule`. 
+<img src="https://raw.githubusercontent.com/wiki/AGH-Code-Industry/archimedes/images/logo.png"> <br>
 
-First, clone this repo into your directory with dependencies using `git submodule` command.
+Archimedes is a game engine, developed at [AGH Code Industry](https://github.com/agh-Code-Industry).
 
-``` sh
-git submodule add 'https://github.com/AGH-Code-Industry/archimedes' <dependencies>/archimedes
-```
+## Installation
 
-Then, you can include it in your CMake project.
+For installation steps, please check out this [wiki entry](https://github.com/AGH-Code-Industry/archimedes/wiki/Installation).
 
-``` cmake
-...
+## Usage
 
-add_subdirectory(extern/archimedes)
-target_link_libraries(${PROJECT_NAME} archimedes)
+**Archimedes** can be used as a [Conan2](https://conan.io/) package, available at `https://artifactory.coin.agh.edu.pl/artifactory/api/conan/conan-local`. <br>
+[This template repository](https://github.com/AGH-Code-Industry/archimedes-template) is preconfigured to use **Archimedes** with Conan2 and CMake. <br>
 
-...
-```
 
-# Updating to newest version
-If you have followed [Installation](#Installation) section, you should be able
-to bump archimedes version using 
-``` sh
-git submodule update --remote
-```
+## Support
 
-# Compiling
-```sh
-pip install conan
-conan profile detect --force
-mkdir build
-conan install . --output-folder=build --build=missing -c tools.system.package_manager:mode=install -c tools.system.package_manager:sudo=True
-cd build
-cmake .. -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release
-cmake --build .
-```
-# Running Tests
-If you have followed [Compiling](#Compiling) section, you should be able run tests
-```sh
-cd build
-./test_archimedes
-```
+As of now, Archimedes supports: <br>
 
-# Project structure
-```
-- archimedes
-  - CMakeLists.txt
-  - README.md
-  - LICENSE.md
-  - extern
-      - ... <zależności, które postanowimy trzymać razem z projektem np. glad>
-  - include
-      - ... <headery .h projektu>
-  - src
-      - ... <pliki źródłowe .cpp projektu> 
-  - tests
-      - ... <pliki źródłowe testów jednostkowych> 
-```
+- x64:
+  - Windows:
+	- MSVC (19.44)
+  - GNU/Linux:
+	- GCC (14)
